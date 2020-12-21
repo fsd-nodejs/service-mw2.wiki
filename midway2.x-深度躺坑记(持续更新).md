@@ -119,4 +119,5 @@ TypeError: Cannot convert undefined or null to object
 ---
 
 以下2020年12月21日更新
+
 最近发现 midway2.x 在 Node.js 10.x 版本跑 CI 会经常丢失 applicationContext，如果你正在使用 Node.js 10.x 的版本，建议升级使用最新的 LTS 版本。排查该问题后，会在文章更新最新的状态。
